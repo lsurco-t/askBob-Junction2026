@@ -1,6 +1,6 @@
 # Engineering rules
 
-Our rules for bobBuilder, adapted from the ones we used on Lease Loop. They are stack-neutral for now: once we pick the stack, hooks and CI will enforce them, and this file will name the exact commands.
+Our rules for askBob, adapted from the ones we used on Lease Loop. They are stack-neutral for now: once we pick the stack, hooks and CI will enforce them, and this file will name the exact commands.
 
 ## 1. Conventional commits
 
