@@ -2,6 +2,10 @@
 
 Ask construction drawings questions in plain language and get answers you can check: every answer cites the exact spot on the drawing (or the exact IFC element) it came from. Built for Stoa's "Make Blueprints Talk" challenge at Junction. The brief is in [docs/challenge.md](docs/challenge.md).
 
+[![askBob reading a scanned floor plan: rooms, doors, windows and fixtures traced on the drawing, and the hovered bedroom's area (22.00 m²) computed from the printed scale](docs/screenshot.png)](docs/screenshot.png)
+
+<sub>Drawing: Overhills, Harriman Cottage, first floor plan. Historic American Buildings Survey, public domain, via Wikimedia Commons.</sub>
+
 ## How it works
 
 ```
